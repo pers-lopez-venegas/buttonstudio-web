@@ -59,6 +59,7 @@ a:hover {
 }
 
 .header-layout,
+.header-brand,
 .footer-layout,
 .navigation,
 .brand {
@@ -77,6 +78,11 @@ a:hover {
   padding-block: 0.65rem;
 }
 
+.header-brand {
+  flex: none;
+  gap: 1rem;
+}
+
 .brand {
   gap: 0.6rem;
   color: var(--ink);
@@ -88,6 +94,19 @@ a:hover {
 
 .brand img {
   object-fit: contain;
+}
+
+.language-link {
+  padding: 0.28rem 0.62rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.language-link:hover {
+  background: var(--lavender);
 }
 
 .navigation {
@@ -149,6 +168,13 @@ h3 {
   margin: 1.25rem 0 1.6rem;
   color: var(--muted);
   font-size: clamp(1rem, 1.5vw, 1.2rem);
+}
+
+.hero-copy .hero-benefits {
+  margin-block-start: -0.7rem;
+  color: var(--ink);
+  font-size: 0.94rem;
+  font-weight: 650;
 }
 
 .button {
@@ -356,6 +382,97 @@ h3 {
   margin-block-start: 0.45rem;
 }
 
+.comparison {
+  padding-block-end: clamp(2.7rem, 6vw, 4.5rem);
+}
+
+.comparison-intro {
+  margin: 0.55rem 0 1.25rem;
+  color: var(--muted);
+}
+
+.comparison-table {
+  inline-size: 100%;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  border-spacing: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.93rem;
+  text-align: start;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 0.95rem clamp(0.75rem, 1.6vw, 1.2rem);
+  text-align: start;
+  vertical-align: top;
+}
+
+.comparison-table thead th {
+  background: var(--lavender);
+  font-size: 0.85rem;
+}
+
+.comparison-table thead th:first-child {
+  inline-size: 19%;
+  border-start-start-radius: calc(1rem - 1px);
+}
+
+.comparison-table thead th:nth-child(2) {
+  inline-size: 26%;
+}
+
+.comparison-table thead th:nth-child(3) {
+  inline-size: 19%;
+}
+
+.comparison-table thead th:last-child {
+  border-start-end-radius: calc(1rem - 1px);
+}
+
+.comparison-table tbody th,
+.comparison-table tbody td {
+  border-block-start: 1px solid var(--line);
+  background: var(--comparison-row, var(--surface));
+}
+
+.comparison-table .comparison-featured {
+  --comparison-row: #f5f1ff;
+}
+
+.comparison-table .comparison-featured th {
+  box-shadow: inset 3px 0 var(--accent);
+}
+
+.comparison-table tbody tr:last-child th {
+  border-end-start-radius: calc(1rem - 1px);
+}
+
+.comparison-table tbody tr:last-child td:last-child {
+  border-end-end-radius: calc(1rem - 1px);
+}
+
+.comparison-table th span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+
+.comparison-source {
+  display: block;
+  inline-size: fit-content;
+  margin-block-start: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.comparison-note {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   background: var(--surface);
@@ -402,9 +519,70 @@ h3 {
   }
 }
 
-@media (max-width: 28rem) {
+@media (max-width: 48rem) {
   .header-layout {
     flex-wrap: wrap;
     gap: 0.45rem 1rem;
+  }
+
+  .header-brand {
+    inline-size: 100%;
+    justify-content: space-between;
+  }
+
+  .comparison-table,
+  .comparison-table tbody,
+  .comparison-table tr,
+  .comparison-table th,
+  .comparison-table td {
+    display: block;
+  }
+
+  .comparison-table,
+  .comparison-table tbody th,
+  .comparison-table tbody td {
+    border: 0;
+    border-radius: 0;
+  }
+
+  .comparison-table thead {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .comparison-table tr {
+    margin-block-end: 0.7rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
+    background: var(--comparison-row, var(--surface));
+  }
+
+  .comparison-table .comparison-featured {
+    border-inline-start: 3px solid var(--accent);
+  }
+
+  .comparison-table .comparison-featured th {
+    box-shadow: none;
+  }
+
+  .comparison-table tbody th,
+  .comparison-table tbody td {
+    padding: 0;
+  }
+
+  .comparison-table tbody td {
+    margin-block-start: 0.65rem;
+  }
+
+  .comparison-table td::before {
+    display: block;
+    color: var(--muted);
+    content: attr(data-label) / "";
+    font-size: 0.79rem;
+    font-weight: 700;
   }
 }

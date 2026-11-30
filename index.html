@@ -3,9 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ButtonStudio para Windows. Diseña fotobotones, organiza tus planillas e imprime a tamaño real.">
+  <meta name="description" content="Diseña fotobotones e imprime a tamaño real con ButtonStudio. Gratis, sin suscripciones y con uso sin conexión en Windows.">
   <meta name="theme-color" content="#faf8ff">
   <title>ButtonStudio · Diseño e impresión de fotobotones</title>
+  <link rel="canonical" href="https://pers-lopez-venegas.github.io/buttonstudio-web/">
+  <link rel="alternate" hreflang="es" href="https://pers-lopez-venegas.github.io/buttonstudio-web/">
+  <link rel="alternate" hreflang="en" href="https://pers-lopez-venegas.github.io/buttonstudio-web/en/">
   <link rel="icon" href="img/buttonstudio.ico" type="image/x-icon">
   <link rel="stylesheet" href="estilos.css">
 </head>
@@ -14,12 +17,16 @@
 
   <header class="site-header">
     <div class="container header-layout">
-      <a class="brand" href="#inicio">
-        <img src="img/buttonstudio.ico" width="32" height="32" alt="">
-        <span>ButtonStudio</span>
-      </a>
+      <div class="header-brand">
+        <a class="brand" href="#inicio">
+          <img src="img/buttonstudio.ico" width="32" height="32" alt="">
+          <span>ButtonStudio</span>
+        </a>
+        <a class="language-link" href="en/" hreflang="en" lang="en">English</a>
+      </div>
       <nav class="navigation" aria-label="Principal">
         <a href="#herramientas">Herramientas</a>
+        <a href="#comparativa">Comparativa</a>
         <a href="#instalacion">Instalación</a>
         <a class="nav-download" href="#descargas">Descargas</a>
       </nav>
@@ -31,6 +38,7 @@
       <div class="hero-copy">
         <h1 id="titulo">Diseña tus <em>fotobotones</em></h1>
         <p>Combina imágenes y texto, acomoda tus diseños en una planilla e imprime cada pieza a la medida de tu molde.</p>
+        <p class="hero-benefits">Gratis, sin suscripciones ni cargos ocultos. Funciona sin conexión una vez instalado.</p>
         <a class="button button-primary" href="https://github.com/pers-lopez-venegas/buttonstudio-web/releases/download/v0.2.0/ButtonStudio-Setup-0.2.0-x64.exe">
           <span class="download-icon" aria-hidden="true">↓</span> Descargar para Windows
         </a>
@@ -105,6 +113,67 @@
           <li>GPU compatible con Vulkan para la mejora de imágenes con IA.</li>
         </ul>
       </div>
+    </section>
+
+    <section class="comparison container" id="comparativa" aria-labelledby="titulo-comparativa">
+      <h2 id="titulo-comparativa">Comparativa de software para fotobotones</h2>
+      <p class="comparison-intro">Compara el costo, el uso sin internet y las herramientas para diseñar y preparar planillas.</p>
+      <table class="comparison-table" role="table" aria-labelledby="titulo-comparativa" aria-describedby="nota-comparativa">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader">Programa</th>
+            <th scope="col" role="columnheader">Precio y acceso</th>
+            <th scope="col" role="columnheader">¿Funciona sin internet?</th>
+            <th scope="col" role="columnheader">Diseño e impresión</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          <tr class="comparison-featured" role="row">
+            <th scope="row" role="rowheader">ButtonStudio</th>
+            <td role="cell" data-label="Precio y acceso"><strong>Gratis.</strong> Sin cuenta, suscripciones ni cargos ocultos.</td>
+            <td role="cell" data-label="¿Funciona sin internet?"><strong>Sí.</strong> Aplicación instalada en Windows x64.</td>
+            <td role="cell" data-label="Diseño e impresión">Editor por capas, texto curvo, datos variables con texto e imágenes desde CSV y mejora de imágenes con IA local. Planillas de varias páginas, impresión a tamaño real y exportación PNG a 300 ppp.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">
+              Button Design Studio
+              <a class="comparison-source" href="https://buttondesignstudio.com/" aria-label="Funciones y precios de Button Design Studio">Funciones y precios</a>
+            </th>
+            <td role="cell" data-label="Precio y acceso">Demo gratis con marca de agua en la exportación. Lite, <strong>US$19,95/año</strong>. Pro, <strong>US$29,95/año</strong>.</td>
+            <td role="cell" data-label="¿Funciona sin internet?">Editor en línea.</td>
+            <td role="cell" data-label="Diseño e impresión">Doce tamaños redondos, texto en arco y exportación PDF o PNG. Pro añade diseños cuadrados y rectangulares e importación de listas deportivas desde CSV.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">
+              Build-a-Button <span>American Button Machines</span>
+              <a class="comparison-source" href="https://www.americanbuttonmachines.com/pages/build-a-button" aria-label="Funciones y membresías de Build-a-Button">Funciones y membresías</a>
+            </th>
+            <td role="cell" data-label="Precio y acceso">Lite gratis al registrarse en su lista de correo. Estudio completo desde <strong>US$12,95 por una semana</strong>, con opción vitalicia de US$299,95. Los planes temporales se renuevan manualmente.</td>
+            <td role="cell" data-label="¿Funciona sin internet?">Requiere conexión. Se usa en el navegador.</td>
+            <td role="cell" data-label="Diseño e impresión">Lite prepara una hoja a partir de una imagen o una lista de nombres. El estudio completo añade capas, texto curvo, plantillas, diseños guardados y listas de nombres desde CSV.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">
+              ButtonMaker <span>Cutout Designer</span>
+              <a class="comparison-source" href="https://buttonmaker.app/" aria-label="Funciones de ButtonMaker">Funciones</a>
+              <a class="comparison-source" href="https://buttonmaker.app/pricing" aria-label="Planes de ButtonMaker">Planes</a>
+            </th>
+            <td role="cell" data-label="Precio y acceso">Tinker gratis, con 5 diseños al mes y anuncios. Maker, <strong>US$4,99/mes</strong>. Producer, <strong>US$19,99/mes</strong>.</td>
+            <td role="cell" data-label="¿Funciona sin internet?">Editor en línea.</td>
+            <td role="cell" data-label="Diseño e impresión">PDF con guías de corte y sangrado según la prensa. Los planes de pago añaden diseños ilimitados, plantillas a medida y créditos de IA. Producer añade capas de texto y personalización desde CSV.</td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader">
+              ButtonMakerPro
+              <a class="comparison-source" href="https://buttonmakerpro.com/" aria-label="Funciones y precios de ButtonMakerPro">Funciones y precios</a>
+            </th>
+            <td role="cell" data-label="Precio y acceso">Cuenta gratis para explorar el editor web. Maker desde <strong>US$9,99/mes</strong>. Pase web de 24 horas por US$4,99.</td>
+            <td role="cell" data-label="¿Funciona sin internet?"><strong>Sí, desde Maker.</strong> Su aplicación de Windows permite diseñar e imprimir sin conexión.</td>
+            <td role="cell" data-label="Diseño e impresión">Diseño de fotobotones e imanes, planillas calibradas y exportación PDF o PNG. Según el plan, incluye pedidos por QR, tienda en línea y cobros.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="comparison-note" id="nota-comparativa">Precios de referencia en dólares estadounidenses (USD). Funciones y planes consultados el <time datetime="2026-11-30">30 de noviembre de 2026</time> en los sitios de cada proveedor.</p>
     </section>
   </main>
 
